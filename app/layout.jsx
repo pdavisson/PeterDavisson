@@ -1,0 +1,1 @@
+import './globals.css';export const metadata={title:'Peter Davisson | Enterprise Technology Leadership',description:'Engineering leadership, enterprise strategy, AI and digital transformation.'};export default function Layout({children}){return <html lang="en"><body>{children}</body></html>}

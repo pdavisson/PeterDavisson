@@ -1,0 +1,11 @@
+pages:
+  image: node:22
+  script:
+    - npm install
+    - npm run build
+    - mv public source-public
+    - mv out public
+  artifacts:
+    paths: [public]
+  rules:
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
